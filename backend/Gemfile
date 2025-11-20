@@ -1,0 +1,13 @@
+source "https://rubygems.org"
+
+ruby RUBY_VERSION rescue nil
+
+gem "sinatra"
+gem "rack"
+gem "puma"
+gem "vonage"
+gem "faye-websocket"
+gem "dotenv"
+
+
+
