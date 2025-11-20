@@ -1,6 +1,6 @@
 # Quick Start Guide - Example call
 
-This guide will help you set up and run the voice-call-ror application on localhost, including creating a Vonage application, setting up tunnels, and configuring webhooks.
+This guide will help you set up and run the calling-example application on localhost, including creating a Vonage application, setting up tunnels, and configuring webhooks.
 
 ## Prerequisites
 
@@ -40,14 +40,14 @@ This guide will help you set up and run the voice-call-ror application on localh
 ### Backend (Ruby)
 
 bash
-cd voice-call-ror/backend
+cd calling-example/backend
 bundle install
 
 
 ### Frontend (Node.js)
 
 bash
-cd voice-call-ror/frontend
+cd calling-example/frontend
 npm install
 
 
@@ -58,7 +58,7 @@ npm install
 Create a .env file in the backend/ directory:
 
 bash
-cd voice-call-ror/backend
+cd calling-example/backend
 touch .env
 
 
@@ -93,7 +93,7 @@ AUDIO_WS_URL=wss://your-ngrok-url.ngrok.io
 Create a .env file in the frontend/ directory (optional, defaults are set):
 
 bash
-cd voice-call-ror/frontend
+cd calling-example/frontend
 touch .env
 
 
@@ -147,7 +147,7 @@ If using VONAGE_PRIVATE_KEY_PATH, place your downloaded private key file in the 
 
 bash
 # Copy your downloaded private.key file to:
-voice-call-ror/backend/private.key
+calling-example/backend/private.key
 
 
 Make sure the path in .env matches the actual file location.
@@ -157,7 +157,7 @@ Make sure the path in .env matches the actual file location.
 Before running the full app, you can test your Vonage credentials:
 
 bash
-cd voice-call-ror/backend
+cd calling-example/backend
 ruby test_credentials.rb
 
 
@@ -177,7 +177,7 @@ ngrok http 9292
 
 ### Terminal 2: Start Backend
 bash
-cd voice-call-ror/backend
+cd calling-example/backend
 ruby server.rb
 
 
@@ -192,7 +192,7 @@ Starting server on http://0.0.0.0:9292
 
 ### Terminal 3: Start Frontend
 bash
-cd voice-call-ror/frontend
+cd calling-example/frontend
 npm run dev
 
 
